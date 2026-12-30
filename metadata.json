@@ -1,0 +1,9 @@
+{
+  "uuid": "winv@gliderv5.github.io",
+  "name": "Win-V",
+  "description": "Clipboard history, emojis and GIFs in a single panel that opens next to the text cursor.\n\nThis extension accesses the clipboard: it reads what you copy (text, images, files) to build the history, and writes the item you pick back to it. The history stays on your computer. Only pinned items are kept after logout, and content flagged as a password by its application is ignored.\n\nNo keyboard shortcut is set by default: choose one in the preferences.\n\nGIF search contacts GIPHY, only when you open the GIF tab, and needs your own free API key.",
+  "shell-version": ["50"],
+  "url": "https://github.com/GliderV5/Win-V",
+  "settings-schema": "org.gnome.shell.extensions.winv",
+  "gettext-domain": "winv"
+}

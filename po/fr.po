@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: winv\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Recent"
+msgstr "Récents"
+
+msgid "Smileys and emotion"
+msgstr "Smileys et émotions"
+
+msgid "People and body"
+msgstr "Personnes et corps"
+
+msgid "Animals and nature"
+msgstr "Animaux et nature"
+
+msgid "Food and drink"
+msgstr "Nourriture et boissons"
+
+msgid "Travel and places"
+msgstr "Voyages et lieux"
+
+msgid "Activities"
+msgstr "Activités"
+
+msgid "Objects"
+msgstr "Objets"
+
+msgid "Symbols"
+msgstr "Symboles"
+
+msgid "Flags"
+msgstr "Drapeaux"
+
+msgid "Search the history"
+msgstr "Rechercher dans l’historique"
+
+msgid "Clipboard"
+msgstr "Presse-papier"
+
+msgid "Clear all"
+msgstr "Tout effacer"
+
+msgid "No results."
+msgstr "Aucun résultat."
+
+msgid "The history is empty. Copy some text, an image or files."
+msgstr "L’historique est vide. Copiez du texte, une image ou des fichiers."
+
+msgid "Unpin"
+msgstr "Désépingler"
+
+msgid "Pin"
+msgstr "Épingler"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Search emojis"
+msgstr "Rechercher un emoji"
+
+msgid "Results"
+msgstr "Résultats"
+
+msgid "No emoji."
+msgstr "Aucun emoji."
+
+msgid "Variants: %s"
+msgstr "Variantes : %s"
+
+msgid "Search GIFs"
+msgstr "Rechercher un GIF"
+
+msgid "GIPHY refused this key."
+msgstr "GIPHY a refusé cette clé."
+
+msgid "GIPHY limit reached. Try again later."
+msgstr "Limite de GIPHY atteinte. Réessayez plus tard."
+
+msgid "GIPHY cannot be reached. Check your connection."
+msgstr "Impossible de joindre GIPHY. Vérifiez votre connexion."
+
+msgid "GIFs need a free GIPHY API key:\n1. Sign up on developers.giphy.com\n2. Create an app and choose “API”\n3. Paste the key here and press Enter"
+msgstr "Les GIFs demandent une clé API GIPHY gratuite :\n1. Créez un compte sur developers.giphy.com\n2. Créez une application et choisissez « API »\n3. Collez la clé ici et appuyez sur Entrée"
+
+msgid "GIPHY API key"
+msgstr "Clé API GIPHY"
+
+msgid "Loading…"
+msgstr "Chargement…"
+
+msgid "Open developers.giphy.com"
+msgstr "Ouvrir developers.giphy.com"
+
+msgid "No GIF found."
+msgstr "Aucun GIF trouvé."
+
+msgid "Shift+click: paste the link"
+msgstr "Maj+clic : coller le lien"
+
+msgid "The GIF could not be downloaded."
+msgstr "Le téléchargement du GIF a échoué."
+
+msgid "Emojis"
+msgstr "Emojis"
+
+msgid "GIFs"
+msgstr "GIFs"
+
+msgid "Paste automatically"
+msgstr "Coller automatiquement"
+
+msgid "Insert the selected item in the active window"
+msgstr "Insérer l’élément choisi dans la fenêtre active"
+
+msgid "History size"
+msgstr "Taille de l’historique"
+
+msgid "Pinned items are not counted"
+msgstr "Les éléments épinglés ne sont pas comptés"
+
+msgid "Create a free API key on developers.giphy.com"
+msgstr "Créez une clé API gratuite sur developers.giphy.com"
+
+msgid "Keyboard shortcut"
+msgstr "Raccourci clavier"
+
+msgid "Super+V is used by the notification list unless you change it in Settings"
+msgstr "Super+V sert à la liste des notifications, sauf si vous le changez dans les Paramètres"
+
+msgid "Not set"
+msgstr "Non défini"
+
+msgid "Press the new shortcut"
+msgstr "Appuyez sur le nouveau raccourci"
+
+msgid "Escape to cancel, Backspace to remove the shortcut"
+msgstr "Échap pour annuler, Retour arrière pour supprimer le raccourci"
+
+msgid "Cancel"
+msgstr "Annuler"

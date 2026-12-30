@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: winv\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Recent"
+msgstr ""
+
+msgid "Smileys and emotion"
+msgstr ""
+
+msgid "People and body"
+msgstr ""
+
+msgid "Animals and nature"
+msgstr ""
+
+msgid "Food and drink"
+msgstr ""
+
+msgid "Travel and places"
+msgstr ""
+
+msgid "Activities"
+msgstr ""
+
+msgid "Objects"
+msgstr ""
+
+msgid "Symbols"
+msgstr ""
+
+msgid "Flags"
+msgstr ""
+
+msgid "Search the history"
+msgstr ""
+
+msgid "Clipboard"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No results."
+msgstr ""
+
+msgid "The history is empty. Copy some text, an image or files."
+msgstr ""
+
+msgid "Unpin"
+msgstr ""
+
+msgid "Pin"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Search emojis"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "No emoji."
+msgstr ""
+
+msgid "Variants: %s"
+msgstr ""
+
+msgid "Search GIFs"
+msgstr ""
+
+msgid "GIPHY refused this key."
+msgstr ""
+
+msgid "GIPHY limit reached. Try again later."
+msgstr ""
+
+msgid "GIPHY cannot be reached. Check your connection."
+msgstr ""
+
+msgid "GIFs need a free GIPHY API key:\n1. Sign up on developers.giphy.com\n2. Create an app and choose “API”\n3. Paste the key here and press Enter"
+msgstr ""
+
+msgid "GIPHY API key"
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "Open developers.giphy.com"
+msgstr ""
+
+msgid "No GIF found."
+msgstr ""
+
+msgid "Shift+click: paste the link"
+msgstr ""
+
+msgid "The GIF could not be downloaded."
+msgstr ""
+
+msgid "Emojis"
+msgstr ""
+
+msgid "GIFs"
+msgstr ""
+
+msgid "Paste automatically"
+msgstr ""
+
+msgid "Insert the selected item in the active window"
+msgstr ""
+
+msgid "History size"
+msgstr ""
+
+msgid "Pinned items are not counted"
+msgstr ""
+
+msgid "Create a free API key on developers.giphy.com"
+msgstr ""
+
+msgid "Keyboard shortcut"
+msgstr ""
+
+msgid "Super+V is used by the notification list unless you change it in Settings"
+msgstr ""
+
+msgid "Not set"
+msgstr ""
+
+msgid "Press the new shortcut"
+msgstr ""
+
+msgid "Escape to cancel, Backspace to remove the shortcut"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
